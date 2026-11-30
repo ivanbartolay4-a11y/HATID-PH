@@ -1,0 +1,35 @@
+{
+  "chain": "Mang Inasal",
+  "category": "Sisig & BBQ",
+  "source_kind": "Official Mang Inasal product photography (order.manginasal.ph catalogue, /jedi/mi/prod/)",
+  "items": [
+    {
+      "row": "Bangus Sisig",
+      "official_card": "Bangus Sisig",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/BangusSisig_20250430145126.jpg?s=700",
+      "price_php": 165
+    },
+    {
+      "row": "Pork Sisig",
+      "official_card": "Pork Sisig Rice Bowl Solo",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PorkSisigRiceBowl_20260922225516.jpg?s=700",
+      "price_php": 155,
+      "note": "Red 'NEW!' ribbon removed by cropping below it + whitening faint remnants; food untouched."
+    },
+    {
+      "row": "Pork BBQ (2 sticks)",
+      "official_card": "2 pcs Pork BBQ",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/2pcsPorkBBQ_20250425171543.jpg?s=700",
+      "price_php": 99
+    },
+    {
+      "row": "Pork BBQ (4 sticks)",
+      "official_card": "Pork BBQ Buddy Size (4 sticks)",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PorkBBQBuddySize_20250425171816.jpg?s=700",
+      "price_php": 185,
+      "note": "Now uses the official 4-stick Buddy Size card, so the stick count matches the row name. No rice/drink in this card (Buddy Size is BBQ + sauce only)."
+    }
+  ],
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

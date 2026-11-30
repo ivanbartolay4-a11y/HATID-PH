@@ -1,0 +1,13 @@
+# Big raw downloads / staging (never part of the app)
+google_drive/
+.handoff/
+
+# Image masters and cut-outs are regenerable from the embedded copies
+food/src/
+food/cut/
+
+# Local tooling noise
+__pycache__/
+*.pyc
+.venv/
+node_modules/

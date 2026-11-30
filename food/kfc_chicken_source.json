@@ -1,0 +1,35 @@
+{
+  "chain": "KFC",
+  "category": "Chicken",
+  "source_kind": "Official KFC Philippines menu data + product photography (www.kfc.com.ph/menu, tictuk CDN)",
+  "changes": "Demo rows '1-pc Original Recipe w/ Rice ₱145', '2-pc Original Recipe w/ Rice ₱165', '1-pc Hot & Crispy w/ Rice ₱145', '8-pc Bucket ₱649' replaced by the real CHICKEN SKUs (the 8-pc bucket already lives in Bucket Combos). KFC PH sells one chicken plate with a choice of Original Recipe or Hot & Crispy, so the duplicated demo rows were collapsed into the 4 official ala carte / meal sizes.",
+  "items": [
+    {
+      "row": "1-PC Chicken Ala Carte",
+      "price_php": 115,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/1PCCHK.jpg",
+      "official_card": "1-PC Chicken Ala Carte"
+    },
+    {
+      "row": "1-PC Chicken Meal",
+      "price_php": 140,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/A1PCCBO.jpg",
+      "official_card": "1-PC Chicken Meal"
+    },
+    {
+      "row": "2-PC Chicken Ala Carte",
+      "price_php": 220,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/2PCCHK.jpg",
+      "official_card": "2-PC Chicken Ala Carte"
+    },
+    {
+      "row": "2-PC Chicken Meal",
+      "price_php": 245,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/A2PCCBO.jpg",
+      "official_card": "2-PC Chicken Meal"
+    }
+  ],
+  "note": "KFC cards ship on a marble table with a bokeh garden backdrop. Background removed (rembg silueta / OpenCV grabCut) and re-composited on pure white; food, packaging, gravy and KFC logo untouched.",
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

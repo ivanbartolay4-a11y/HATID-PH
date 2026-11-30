@@ -1,0 +1,1016 @@
+{
+ "Doom Tenders And Bucket Combo": {
+  "image": "DOOMTNDRSCOBCBO.jpg",
+  "price": 1255.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A crave-worthy KFC bucket made to share with 6pc Original Recipe Chicken or Hot & Spicy chicken, 6pc Original Recipe Tenders served with 3 rice, 3 regular sides"
+ },
+ "Doom Tenders Fully Loaded Box": {
+  "image": "DOOMTENDERSFLB.jpg",
+  "price": 465.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Load up with this new epic hunger buster meal. It includes 2pc Original Recipe Tenders, KFC Doom Burger, served with regular fries and a regular drink."
+ },
+ "6Pc Doom Bucket Combo": {
+  "image": "6PCDOOMBUCKETCBO.jpg",
+  "price": 805.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A crave-worthy KFC bucket made to share with 6pc Original Recipe Chicken or Hot & Spicy chicken, served with 3 rice, 3 regular sides, 3 regular drinks, 1 large "
+ },
+ "6Pc Doom Tenders": {
+  "image": "6PCDOOMTENDERS.jpg",
+  "price": 480.0,
+  "cat": "WHAT'S NEW",
+  "desc": "It's KFC's 6pc hand-breaded breast meat strips with KFC signature Original Recipe Flavor, served with gravy and 2 regular Doom dips."
+ },
+ "2Pc Doom Tenders": {
+  "image": "2PCDOOMTENDERS.jpg",
+  "price": 180.0,
+  "cat": "WHAT'S NEW",
+  "desc": "It's KFC's 2pc hand-breaded breast meat strips with KFC signature Original Recipe Flavor, served with gravy and your choice of regular Doom dip."
+ },
+ "Doom Burger Fully Loaded Box": {
+  "image": "DOOMBURGERFLB.jpg",
+  "price": 370.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Load up with this new epic hunger buster meal. It includes 1 piece of our signature Original Recipe chicken, KFC Doom Burger, served with steamed rice and a reg"
+ },
+ "Doom Burger Combo": {
+  "image": "DOOMBURGERCBO.jpg",
+  "price": 305.0,
+  "cat": "WHAT'S NEW",
+  "desc": "KFC's signature spicy, crispy, bigger  Zinger fillet with doom cola sauce, smoky green mayo, lettuce and sliced cheese, served with regular fries and regular dr"
+ },
+ "Doom Burger Ala Carte": {
+  "image": "DOOMBURGERAC.jpg",
+  "price": 230.0,
+  "cat": "WHAT'S NEW",
+  "desc": "KFC's signature spicy, crispy, bigger  Zinger fillet with doom cola sauce, smoky green mayo, lettuce and sliced cheese."
+ },
+ "2pc Crispy Tenders Rice Combo": {
+  "image": "CRISPYTENDERSRICECBO.jpg",
+  "price": 270.0,
+  "cat": "WHAT'S NEW",
+  "desc": "2 pcs. crispy, juicy and hand-breaded dark meat tenders, served with rice, gravy, your choice of dip, side, and drink."
+ },
+ "2pc Crispy Tenders Rice Meal": {
+  "image": "CRISPYTENDERSRICEML.jpg",
+  "price": 220.0,
+  "cat": "WHAT'S NEW",
+  "desc": "2 pcs. crispy, juicy and hand-breaded dark meat tenders, served with rice, gravy, your choice of dip, and a drink."
+ },
+ "2pc Crispy Tenders Rice Ala Carte": {
+  "image": "CRISPYTENDERSRICEALC.jpg",
+  "price": 200.0,
+  "cat": "WHAT'S NEW",
+  "desc": "2 pcs. crispy, juicy and hand-breaded dark meat tenders, served with rice, gravy and your choice of dip."
+ },
+ "6pc Crispy Tenders Ala Carte": {
+  "image": "CRISPYTENDERSGROUP.jpg",
+  "price": 465.0,
+  "cat": "WHAT'S NEW",
+  "desc": "6 pcs. crispy, juicy and hand-breaded dark meat tenders, served with gravy and your choice of 3 dips."
+ },
+ "2pc Crispy Tenders Combo": {
+  "image": "CRISPYTENDERSCBO.jpg",
+  "price": 260.0,
+  "cat": "WHAT'S NEW",
+  "desc": "2 pcs. crispy, juicy and hand-breaded dark meat tenders, served with gravy and your choice of dip, side, and drink."
+ },
+ "2pc Crispy Tenders Ala Carte": {
+  "image": "CRISPYTENDERSALC.jpg",
+  "price": 160.0,
+  "cat": "WHAT'S NEW",
+  "desc": "2 pcs. crispy, juicy and hand-breaded dark meat tenders, served with gravy and your choice of dip."
+ },
+ "4pc Crispy Tenders Add-On": {
+  "image": "ADD4CRISPYTENDER.jpg",
+  "price": 290.0,
+  "cat": "WHAT'S NEW",
+  "desc": "4 pcs. crispy, juicy and hand-breaded dark meat tenders, the perfect quick add-on. (No dip and gravy)"
+ },
+ "1pc Crispy Tenders Add-On": {
+  "image": "ADDCRISPYTENDER.jpg",
+  "price": 85.0,
+  "cat": "WHAT'S NEW",
+  "desc": "1 pc. crispy, juicy and hand-breaded dark meat tenders, the perfect quick add-on. (No dip and gravy)"
+ },
+ "Cali Maki Tenders Twister Chicken Meal": {
+  "image": "TNDRSTWISTERML.jpg",
+  "price": 265.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Cali Maki Tenders Twister with 1pc Chicken with rice, gravy and drink."
+ },
+ "Crave Duo": {
+  "image": "TNDRSCRAVEDUO.jpg",
+  "price": 375.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Zinger + Tenders Twister with 2pcs Iced teas"
+ },
+ "Tenders Twister Two-Gether": {
+  "image": "TNDRSTWISTGTR.jpg",
+  "price": 365.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Double the crave with Tenders Twister Two-gether! 2pcs Tenders Twister with 2pcs Iced teas"
+ },
+ "Cali Maki Tenders Twister Fully Loaded Box": {
+  "image": "TNDRSTWISTERFLB.jpg",
+  "price": 385.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Cali Maki Tenders Twister with 1pc Chicken with rice, gravy, drink and fixin."
+ },
+ "Real Chicken Duo": {
+  "image": "REALCHICKENDUO.jpg",
+  "price": 410.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Double the chicken, double the rice! Enjoy an Ala King Zinger Steak and 2-pc KFC Tenders Rice, served with two extra rice, one gravy, and one dip of your choice"
+ },
+ "Famous Bowl Fully Loaded Meal Double Rice Deal": {
+  "image": "1PCFLBOXFAMCBO2.jpg",
+  "price": 290.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Load up with a complete meal in a box: 1 pc. chicken, Mushroom Soup, Famous Bowl, 2 Rice and Drink"
+ },
+ "2-Pc Fully Loaded Meal Double Rice Deal": {
+  "image": "2PCFLBOXCBO2.jpg",
+  "price": 315.0,
+  "cat": "WHAT'S NEW",
+  "desc": "2 pieces of your favorite Original Recipe or Hot & Crispy chicken, paired with 2 steamed rice, mushroom soup, regular mashed potato, and your choice of drink."
+ },
+ "Shots Fully Loaded Meal Double Rice Deal": {
+  "image": "SHOTFLBOXCBO2.jpg",
+  "price": 295.0,
+  "cat": "WHAT'S NEW",
+  "desc": "1 piece of your favorite Original Recipe or Hot & Crispy chicken with 1 regular serving of shots, paired with 2 steamed rice, mushroom soup, regular mashed pota"
+ },
+ "1-Pc Fully Loaded Meal Double Rice Deal": {
+  "image": "1PCFLBOXCBO2.jpg",
+  "price": 225.0,
+  "cat": "WHAT'S NEW",
+  "desc": "1 piece of your favorite Original Recipe or Hot & Crispy chicken, paired with 2 steamed rice, mushroom soup, mashed potato and your choice of drink."
+ },
+ "Zinger Burger Fully Loaded Box Double Rice Deals": {
+  "image": "ZNGRSNDWCHFLMDRD.jpg",
+  "price": 350.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Load up with this new epic hunger buster meal. It includes 1 piece of our signature Original Recipe chicken, Zinger Burger, Mushroom Soup, Mashed Potato, served"
+ },
+ "Zinger Steak Fully Loaded Box Double Rice Deals": {
+  "image": "ZNGRSTKFLMDRD.jpg",
+  "price": 320.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Load up with this new epic hunger buster meal. It includes 1 piece of our signature Original Recipe chicken, Zinger Steak with Ala King sauce, Mushroom Soup, Ma"
+ },
+ "Dip Party Box": {
+  "image": "TENDERSPARTYBOX.jpg",
+  "price": 535.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A shareable feast of KFC's signature flavor with 4 Tenders, Large Shots, 2 dips, 3 gravy, and 3 iced teas."
+ },
+ "Main Character Combo": {
+  "image": "TENDERSMC.jpg",
+  "price": 330.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Double up on KFC's signature flavor with 2pc Tenders with rice, 2pc Tenders Snack, plus 2 dips and 2 gravy."
+ },
+ "2pc Original Recipe Tenders Rice Combo": {
+  "image": "TENDERSRICECBO.jpg",
+  "price": 255.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Two tender, hand-breaded strips with KFC's signature flavor, served with rice, gravy, your choice of dip, side, and drink."
+ },
+ "2pc Original Recipe Tenders Rice Meal": {
+  "image": "TENDERSRICEMEAL.jpg",
+  "price": 205.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Two tender, hand-breaded strips with KFC's signature flavor, served with rice, gravy, your choice of dip, and a drink."
+ },
+ "2pc Original Recipe Tenders Rice Ala Carte": {
+  "image": "TENDERSRICEALC.jpg",
+  "price": 190.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Two tender, hand-breaded strips with KFC's signature flavor, served with rice, gravy, and your choice of dip."
+ },
+ "6pc Original Recipe Tenders Ala Carte": {
+  "image": "TENDERSGROUP.jpg",
+  "price": 440.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Six tender, hand-breaded strips with KFC's signature flavor, served with gravy and your choice of 3 dips."
+ },
+ "2pc Original Recipe Tenders Combo": {
+  "image": "TENDERSSNACKCBO.jpg",
+  "price": 245.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Two tender, hand-breaded strips with KFC's signature flavor, with gravy, your choice of dip, side, and drink."
+ },
+ "2pc Original Recipe Tenders Ala Carte": {
+  "image": "TENDERSSNACKALC.jpg",
+  "price": 150.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Two tender, hand-breaded strips with KFC's signature flavor, served with gravy and your choice of dip."
+ },
+ "4pc Original Recipe Tender Add-On": {
+  "image": "ADD4TENDER.jpg",
+  "price": 275.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A tender, hand-breaded chicken strip with KFC's signature flavor, perfect as a quick add-on for your bucket meal! (No dip and gravy)"
+ },
+ "1pc Original Recipe Tender Add-On": {
+  "image": "ADDORTENDER.jpg",
+  "price": 80.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A tender, hand-breaded chicken strip with KFC's signature flavor, perfect as a quick add-on. (No dip and gravy)"
+ },
+ "FLG Fully Loaded Dip": {
+  "image": "FLGDIPLOADED.jpg",
+  "price": 190.0,
+  "cat": "WHAT'S NEW",
+  "desc": "FLG now for sharing - or not."
+ },
+ "Smoky BBQ Fully Loaded Dip": {
+  "image": "SMOKYBBQLOADED.jpg",
+  "price": 190.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Smoky BBQ now for sharing - or not."
+ },
+ "Sticky Chicky Fully Loaded Dip": {
+  "image": "STICKYLOADED.jpg",
+  "price": 190.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Sticky Chicky now for sharing - or not."
+ },
+ "Buffalo Ranch Fully Loaded Dip": {
+  "image": "BUFFALOLOADED.jpg",
+  "price": 190.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Buffalo Ranch now for sharing - or not."
+ },
+ "FLG Dip": {
+  "image": "FLGDIP.jpg",
+  "price": 50.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A creamy and tangy &quot;Finger Lickin' Good&quot; dip."
+ },
+ "Smoky BBQ Dip": {
+  "image": "SMOKYBBQ.jpg",
+  "price": 50.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Classic BBQ flavor with a deep, smoky sweetness."
+ },
+ "Sticky Chicky Dip": {
+  "image": "STICKYCHICKY.jpg",
+  "price": 50.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Sweet, savory, and irresistibly sticky."
+ },
+ "Buffalo Ranch Dip": {
+  "image": "BUFFALORANCH.jpg",
+  "price": 50.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A creamy, tangy blend with a spicy buffalo kick."
+ },
+ "Zinger Burger Fully Loaded Box": {
+  "image": "ZNGRSNDWCHFLM.jpg",
+  "price": 350.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Load up with this new epic hunger buster meal. It includes 1 piece of our signature Original Recipe chicken, Zinger Burger, Mushroom Soup, Mashed Potato, served"
+ },
+ "Zinger Steak Fully Loaded Box": {
+  "image": "ZNGRSTKFLM.jpg",
+  "price": 315.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Load up with this new epic hunger buster meal. It includes 1 piece of our signature Original Recipe chicken, Zinger Steak with Ala King sauce, Mushroom Soup, Ma"
+ },
+ "Zinger Steak Duo With 2 Drinks": {
+  "image": "ZNGRSTKDUODRNK.jpg",
+  "price": 295.0,
+  "cat": "WHAT'S NEW",
+  "desc": "Double the crave, double the flavor with KFC's Zinger Steak Duo. This meal for 2 brings the heat with 2 Zinger Steak Ala Carte and 2 drinks"
+ },
+ "4-Pc Bucket Combo": {
+  "image": "BMEAL4.jpg",
+  "price": 510.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A smart choice for a group of 2 with 4 pieces of your favorite KFC chicken, gravy, 2 sides, 2 drinks, and 2 servings of rice."
+ },
+ "8-PC Bucket Combo": {
+  "image": "BMEAL2.jpg",
+  "price": 1010.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A crave-worthy KFC bucket made to share with 4-choose between Original Recipe or Hot & Crispy chicken, served with 4 rice, 4 sides and 4 drink of choice."
+ },
+ "6-PC Bucket Combo": {
+  "image": "SWBMEAL.jpg",
+  "price": 780.0,
+  "cat": "WHAT'S NEW",
+  "desc": "A crave-worthy KFC bucket made to share with 3-choose between Original Recipe or Hot & Crispy chicken, served with 3 rice, 3 sides and 3 drink of choice."
+ },
+ "1PC Chicken Chop Bowl Combo": {
+  "image": "CHOP1PCCBO.jpg",
+  "price": 170.0,
+  "cat": "DEALS",
+  "desc": "The 1-pc Chicken Chop Bowl Combo features KFC's crispy Chicken Chop over rice with gravy, paired with your choice of fixins and a refreshing drink."
+ },
+ "1PC Chicken Chop Bowl Meal": {
+  "image": "CHOP1PCML.jpg",
+  "price": 125.0,
+  "cat": "DEALS",
+  "desc": "The Chicken Chop with drink meal includes KFC's crispy Chicken Chop, drizzled with signature gravy over rice, plus your choice of refreshing drink."
+ },
+ "1PC Chicken Chop Bowl Ala Carte": {
+  "image": "CHOP1PCAC.jpg",
+  "price": 95.0,
+  "cat": "DEALS",
+  "desc": "Our 1-pc Chicken Chop Bowl Ala Carte offers a savory, crispy chicken chop paired with our signature gravy and steaming rice, creating a truly satisfying meal."
+ },
+ "Spaghetti Meal": {
+  "image": "ASPAGCBO.jpg",
+  "price": 115.0,
+  "cat": "DEALS",
+  "desc": "Your favorite pinoy-style spaghetti topped with sweet meaty spaghetti sauce and sprinkled with grated cheese, paired with your choice of drink."
+ },
+ "Chicken Burger Combo": {
+  "image": "ABURGCBO.jpg",
+  "price": 150.0,
+  "cat": "DEALS",
+  "desc": "An affordable meal of delicious chicken burger with your choice of fixin and drink."
+ },
+ "Flavor Shots Combo W/ Mashed Potato": {
+  "image": "SWFLVMPOTCBO.jpg",
+  "price": 170.0,
+  "cat": "DEALS",
+  "desc": "Funshots topped with KFC signature gravy with mashed potato and a generous serving of steamed rice, paired with your choice of drink."
+ },
+ "1-PC Chicken Meal": {
+  "image": "A1PCCBO.jpg",
+  "price": 140.0,
+  "cat": "DEALS",
+  "desc": "1 piece of your favorite Original Recipe or Hot and Crispy chicken paired with steamed rice and your choice of drink."
+ },
+ "Chicken Burger": {
+  "image": "CLABURG.jpg",
+  "price": 75.0,
+  "cat": "DEALS",
+  "desc": "KFC's Chicken Burger features a juicy, golden-fried chicken fillet nestled in a soft, toasted bun. Classic, craveable, and always satisfying - it's the original"
+ },
+ "Flavor Shots Ala Carte": {
+  "image": "SWFLVSHOTS.jpg",
+  "price": 95.0,
+  "cat": "DEALS",
+  "desc": "Funshots topped with KFC signature gravy and served with rice."
+ },
+ "1-PC Chicken Ala Carte": {
+  "image": "1PCCHK.jpg",
+  "price": 115.0,
+  "cat": "DEALS",
+  "desc": "1 piece of your favorite Original Recipe or Hot and Crispy chicken paired with steamed rice."
+ },
+ "A.M. 1-Pc Chicken Ala Carte": {
+  "image": "AM1PCCOBALA.jpg",
+  "price": 190.0,
+  "cat": "BREAKFAST",
+  "desc": "1 piece of our signature Original Recipe or Hot and Crispy chicken with scrambled egg and garlic rice"
+ },
+ "A.M. Flavorshots Ala Carte": {
+  "image": "AMFLVSHOTSALA.jpg",
+  "price": 135.0,
+  "cat": "BREAKFAST",
+  "desc": "KFC shots and Gravy served with scrambled egg and garlic rice"
+ },
+ "A.M. Cheese Hotdog Rice Bowl": {
+  "image": "BHOTDOGML.jpg",
+  "price": 155.0,
+  "cat": "BREAKFAST",
+  "desc": "Start your day right with the KFC A.M. Cheese Hotdog Rice Bowl Ã¢â‚¬â€ served with egg and rice for that hearty, satisfying morning needs."
+ },
+ "A.M. Egg Pandesal": {
+  "image": "AMEGGSANDWICH.jpg",
+  "price": 90.0,
+  "cat": "BREAKFAST",
+  "desc": "a.m. Sandwich which is made up of scrambled egg, cheese with mayo all sandwiched in a pandesal bun paired"
+ },
+ "A.M. Ham Pandesal": {
+  "image": "AMHAMSANDWICH.jpg",
+  "price": 115.0,
+  "cat": "BREAKFAST",
+  "desc": "a.m. Sandwich which is made up of chicken ham, scrambled egg, cheese with mayo all sandwiched in a pandesal bun"
+ },
+ "A.M. OR Pandesal": {
+  "image": "AMORSANDWICH.jpg",
+  "price": 135.0,
+  "cat": "BREAKFAST",
+  "desc": "Our signature a.m. sandwich made with Original Recipe Chicken fillet, scrambled egg, cheese, and bacon-flavored mayonnaise, all sandwiched in our soft, pandesal"
+ },
+ "A.M. Cheese Hotdog Rice Bowl Meal": {
+  "image": "BHOTDOGCBO.jpg",
+  "price": 185.0,
+  "cat": "BREAKFAST",
+  "desc": "Power up your morning with the KFC A.M. Cheese Hotdog Rice Bowl mealÃ¢â‚¬â€served with egg, rice, and a drink of your choice."
+ },
+ "A.M. Egg Pandesal Combo": {
+  "image": "AMEGGSWICHML.jpg",
+  "price": 140.0,
+  "cat": "BREAKFAST",
+  "desc": "a.m. Sandwich which is made up of scrambled egg, cheese with mayo all sandwiched in a pandesal bun paired with coffee"
+ },
+ "A.M. Ham Pandesal Combo": {
+  "image": "AMHAMSWICHML.jpg",
+  "price": 160.0,
+  "cat": "BREAKFAST",
+  "desc": "a.m. Sandwich which is made up of chicken ham, scrambled egg, cheese with mayo all sandwiched in a pandesal bun paired with coffee"
+ },
+ "A.M. OR Pandesal Combo": {
+  "image": "AMORSWICHML.jpg",
+  "price": 170.0,
+  "cat": "BREAKFAST",
+  "desc": "a.m. Sandwich which is made up of original recipe chicken fillet, scrambled egg, cheese with mayo all sandwiched in a pandesal bun paired with coffee"
+ },
+ "A.M. Flavorshots Meal": {
+  "image": "AMFLVSHOTSML.jpg",
+  "price": 160.0,
+  "cat": "BREAKFAST",
+  "desc": "KFC shots and Gravy served with scrambled egg and garlic rice"
+ },
+ "A.M. 1-Pc Chicken Rice Meal": {
+  "image": "AM1PCCOBML.jpg",
+  "price": 225.0,
+  "cat": "BREAKFAST",
+  "desc": "1 piece of our signature Original Recipe or Hot and Crispy chicken with scrambled egg, garlic rice and coffee"
+ },
+ "1-PC Fully Loaded Meal": {
+  "image": "1PCFLBOXCBO.jpg",
+  "price": 220.0,
+  "cat": "FULLY LOADED BOX",
+  "desc": "1 piece of your favorite Original Recipe or Hot & Crispy chicken, paired with steamed rice, jr. mushroom soup, mashed potato and your choice of drink."
+ },
+ "Shots Fully Loaded Meal": {
+  "image": "SHOTFLBOXCBO.jpg",
+  "price": 290.0,
+  "cat": "FULLY LOADED BOX",
+  "desc": "Get 1pc of Original Recipe or Hot & Crispy Chicken, 1 regular fun or hot shots fully loaded, steamed rice, jr. mushroom soup, regular mashed potato, and your ch"
+ },
+ "2-PC Fully Loaded Meal": {
+  "image": "2PCFLBOXCBO.jpg",
+  "price": 310.0,
+  "cat": "FULLY LOADED BOX",
+  "desc": "2 pieces of your favorite Original Recipe or Hot & Crispy chicken, paired with steamed rice,jr. mushroom soup, regular mashed potato, and your choice of drink."
+ },
+ "Famous Bowl Fully Loaded Meal": {
+  "image": "1PCFLBOXFAMCBO.jpg",
+  "price": 285.0,
+  "cat": "FULLY LOADED BOX",
+  "desc": "Load up with a complete meal in a box: 1 pc. chicken, Mushroom Soup, Famous Bowl, Rice and Drink"
+ },
+ "2-PC Chicken Ala Carte": {
+  "image": "2PCCHK.jpg",
+  "price": 220.0,
+  "cat": "FAVOURITES",
+  "desc": "2 pieces of your favorite Original Recipe or Hot and Crispy chicken paired with steamed rice."
+ },
+ "2-PC Chicken Meal": {
+  "image": "A2PCCBO.jpg",
+  "price": 245.0,
+  "cat": "FAVOURITES",
+  "desc": "2 pieces of your favorite Original Recipe or Hot and Crispy chicken paired with steamed rice and your choice of drink."
+ },
+ "1-PC Chicken Meal With Mashed Potato": {
+  "image": "1PCCOBMASH.jpg",
+  "price": 185.0,
+  "cat": "FAVOURITES",
+  "desc": "1 piece of your favorite Original Recipe or Hot and Crispy Chicken meal paired with steamed rice, mashed potato, and your choice of drink."
+ },
+ "1-PC Chicken Meal With Soup": {
+  "image": "1PCCOBSOUP.jpg",
+  "price": 185.0,
+  "cat": "FAVOURITES",
+  "desc": "1 piece of your favorite Original Recipe or Hot and Crispy Chicken meal paired with steamed rice, mushroom soup, and your choice of drink."
+ },
+ "1-PC Chicken With Soup Ala Carte": {
+  "image": "1PCCOBSOUPAC.jpg",
+  "price": 170.0,
+  "cat": "FAVOURITES",
+  "desc": "Get a satisfying meal with KFC's 1-PC Original Recipe or Hot & Crispy fried chicken with cream of mushroom soup and a serving of rice."
+ },
+ "Ala King Tenders Rice Bowl Meal": {
+  "image": "AKTENDERSRBML.jpg",
+  "price": 225.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "Tender, hand-breaded strips with KFC's signature flavor, topped with rich, creamy Ala King sauce and corn over rice, with a drink."
+ },
+ "Ala King Tenders Rice Bowl Ala Carte": {
+  "image": "AKTENDERSRBALC.jpg",
+  "price": 180.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "Tender, hand-breaded strips with KFC's signature flavor, topped with rich, creamy Ala King sauce and corn over rice."
+ },
+ "Spaghetti": {
+  "image": "SPAG.jpg",
+  "price": 85.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "With the affordable price of our fast food spaghetti a la carte, you get a healthy serving of pinoy-style spaghetti with sweet, rich, and meaty sauce and grated"
+ },
+ "Spaghetti Super Platter": {
+  "image": "SPAGPLATTERNEW.jpg",
+  "price": 255.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "Enjoy a family-sized spaghetti that's perfect for sharing with loved ones. Get a generous group-size serving of our delicious KFC Spaghetti at an affordable pri"
+ },
+ "1-PC Chicken Spaghetti Meal": {
+  "image": "ACXSPGCBO.jpg",
+  "price": 230.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "Fill up for an affordable price with our Spaghetti with Chicken meal. Get a serving of sweet, pinoy-style spaghetti, Original Recipe or Hot & Crispy chicken, an"
+ },
+ "Sisig Rice Bowl": {
+  "image": "RBSISIG.jpg",
+  "price": 180.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "With the Sisig Rice Bowl, you get our signature crispy chicken sisig with rice, fried chicken skin, a healthy drizzle of sisig sauce and creamy mayo, and a side"
+ },
+ "Ala King Zinger Steak Ala Carte": {
+  "image": "AKZSMAC.jpg",
+  "price": 175.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "For an affordable price, the chicken fillet ala carte lets you enjoy our signature crispy Zinger steak topped with creamy ala king sauce. it's served with delic"
+ },
+ "Sisig Rice Bowl Meal": {
+  "image": "RBSISIGCBO.jpg",
+  "price": 225.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "The Sisig Rice Bowl Meal features KFC Hot Shots drizzled with chicken sisig sauce, fried chicken skin, topped with mayo and a side of egg paired with steamed ri"
+ },
+ "Ala King Zinger Steak Meal": {
+  "image": "AKZSMCBO.jpg",
+  "price": 200.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "The Zinger Steak with drinks includes a crispy chicken fillet drenched in rich Ala King sauce, served with flavorful butter rice and a regular drink for a compl"
+ },
+ "Ala King Zinger Steak Combo": {
+  "image": "AKZSMBCORNCBO.jpg",
+  "price": 250.0,
+  "cat": "BOWLS, PASTAS, & MORE",
+  "desc": "Zinger fillet drenched in Ala King sauce, with Chicken Butter Rice, Buttered Corn and Regular drink"
+ },
+ "Ala King Zinger Steak Bucket": {
+  "image": "AKZSBUCKET.jpg",
+  "price": 550.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "The 4-pc bucket of Ala King Zinger Steak is perfect for sharing. It comes with 4 pieces of KFC's signature Hot & Crispy Zinger fillet topped with creamy ala kin"
+ },
+ "Ala King Zinger Steak Bucket Meal": {
+  "image": "AKZSBUCKETML.jpg",
+  "price": 660.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "The 4-piece Ala King Zinger Steak Bucket Meal features 4 signature Hot & Crispy Zinger fillets topped with ala king sauce, 4 chicken butter rice, and 4 regular "
+ },
+ "Ala King Zinger Steak Bucket Combo": {
+  "image": "AKZSBUCKETCBO.jpg",
+  "price": 840.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "The Ala King Zinger Steak Bucket Combo includes 4 pieces of KFC's Hot & Crispy Zinger steak with Ala King sauce, 4 chicken butter rice, 4 buttered corns, and 4 "
+ },
+ "Bucket Of 6": {
+  "image": "BUCK6.jpg",
+  "price": 595.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "The best things in life come in sixes! The 6-pc KFC Bucket of Chicken contains 6 pieces of our signature Original Recipe or Hot & Crispy fried chicken served wi"
+ },
+ "Bucket Of 8": {
+  "image": "BUCK8.jpg",
+  "price": 765.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "Order enough chicken for the family! The 8-pc KFC Bucket of Chicken contains 8 pieces of our signature Original Recipe or Hot & Crispy fried chicken served with"
+ },
+ "Bucket of 10": {
+  "image": "BUCK10.jpg",
+  "price": 895.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "Order enough chicken for the barkada! The 10-pc KFC Bucket of Chicken contains 10 pieces of our signature Original Recipe or Hot & Crispy fried chicken served w"
+ },
+ "Bucket Of 15": {
+  "image": "BUCK15NEW.jpg",
+  "price": 1260.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "Bring enough chicken for the whole party with the 15-pc KFC Bucket of Chicken! This bucket contains 15 pieces of our signature Original Recipe or Hot & Crispy f"
+ },
+ "Bucket Of 20": {
+  "image": "BUCK20NEW.jpg",
+  "price": 1575.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "Be the life of the party with the 20-pc Bucket of Chicken from KFC! This bucket contains 20 pieces of our signature Original Recipe or Hot and Crispy fried chic"
+ },
+ "Bucket of 6 with Spaghetti Platter": {
+  "image": "BUCK6SPAG.jpg",
+  "price": 800.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "Make it a party with KFC's 6-pc Fried Chicken Bucket with Spaghetti! 6 pieces of our signature Original Recipe or Hot & Crispy fried chicken served with a platt"
+ },
+ "Bucket of 6 with Fixin Super Platter": {
+  "image": "BUCK6PLATTER.jpg",
+  "price": 800.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "The 6-pc KFC Chicken Bucket Meal and Fixin Platter comes with 6 pieces of our signature Original Recipe or Hot & Crispy fried chicken, and 1 side super platter "
+ },
+ "Bucket of 8 with Fixin Super Platter": {
+  "image": "BUCK8PLATTER.jpg",
+  "price": 970.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "Share the 8-pc chicken with Fixin Super Platter! Get 8 pieces of Original Recipe or Hot & Crispy chicken paired with a super platter serving of mashed potato or"
+ },
+ "Bucket of 10 with Super Platter": {
+  "image": "BUCK10PLATTER.jpg",
+  "price": 1250.0,
+  "cat": "BUCKET COMBOS",
+  "desc": "The 10-pc KFC Chicken Bucket Meal and Fixin Platter comes with 10 pieces of our signature Original Recipe or Hot & Crispy fried chicken, and 2 side super platte"
+ },
+ "Zinger Burger Combo (With Ham)": {
+  "image": "ZINGERHAMCBO.jpg",
+  "price": 285.0,
+  "cat": "BURGERS",
+  "desc": "Satisfy your cravings with KFC's famous Zinger BurgerÃ¢â‚¬â€featuring a big, spicy, and crispy chicken fillet topped with savory chicken ham, fresh lettuce, an"
+ },
+ "Zinger Burger (With Ham)": {
+  "image": "ZINGERHAMALC.jpg",
+  "price": 210.0,
+  "cat": "BURGERS",
+  "desc": "Satisfy your cravings with KFC's famous Zinger BurgerÃ¢â‚¬â€featuring a big, spicy, and crispy chicken fillet topped with savory chicken ham, fresh lettuce, an"
+ },
+ "Cali Maki Tenders Twister Combo": {
+  "image": "TNDRSTWISTERCBO.jpg",
+  "price": 205.0,
+  "cat": "BURGERS",
+  "desc": "Enjoy the meatier Cali Maki Tenders Twister, made with KFC's Original Recipe Tenders and paired with your choice of side and drink."
+ },
+ "Cali Maki Tenders Twister Ala Carte": {
+  "image": "TNDRSTWISTERALC.jpg",
+  "price": 145.0,
+  "cat": "BURGERS",
+  "desc": "An Asian-inspired Twister made meatier with KFC's Original Recipe Tenders, wrapped in a toasted tortilla with sweet mango bits, crisp cucumber, and creamy Japan"
+ },
+ "Original Recipe Snacker": {
+  "image": "JRORSW.jpg",
+  "price": 145.0,
+  "cat": "BURGERS",
+  "desc": "The Crispy Chicken Fillet Sandwich, features whole meat seasoned in our Original Recipe and pepper mayo served on a 3.5-inch sesame bun. Check out the chicken f"
+ },
+ "Original Recipe Snacker Combo": {
+  "image": "JRORSWCBO.jpg",
+  "price": 220.0,
+  "cat": "BURGERS",
+  "desc": "Our Snacker Combo features a filling combination of the Junior Original Recipe crispy chicken sandwich with fries, buttered corn, or mashed potato, and your cho"
+ },
+ "Zinger Burger": {
+  "image": "ZNGR.jpg",
+  "price": 195.0,
+  "cat": "BURGERS",
+  "desc": "Satisfy your cravings with KFC's famous Zinger Burger. Enjoy our signature big, spicy, and crispy chicken fillet burger, topped generously with fresh lettuce an"
+ },
+ "Zinger Burger Combo": {
+  "image": "SIGSWCBO.jpg",
+  "price": 270.0,
+  "cat": "BURGERS",
+  "desc": "Our Spicy Chicken Sandwich Combo is made with Zinger chicken fillet, lettuce, and mayo in a kaiser bun. Enjoy with fries, mashed potato, or buttered corn, and y"
+ },
+ "Chicken Cheeseburger": {
+  "image": "CBURWCHZ.jpg",
+  "price": 95.0,
+  "cat": "BURGERS",
+  "desc": "KFC's classic chicken cheeseburger takes your favorite KFC chicken burger and makes it even better with cheese. Original Recipe chicken fillets topped with chee"
+ },
+ "Chicken Cheeseburger Combo": {
+  "image": "CBURWCHZCBO.jpg",
+  "price": 170.0,
+  "cat": "BURGERS",
+  "desc": "KFC's classic chicken cheeseburger takes your favorite KFC chicken burger and makes it even better with cheese. Original Recipe chicken fillet topped with chees"
+ },
+ "Large Shots": {
+  "image": "SHOTS-L.jpg",
+  "price": 145.0,
+  "cat": "SNACKS",
+  "desc": "Fun bite-sized pieces of boneless chicken you can pop."
+ },
+ "Regular Shots": {
+  "image": "SHOTS-R.jpg",
+  "price": 90.0,
+  "cat": "SNACKS",
+  "desc": "Fun bite-sized pieces of boneless chicken you can pop."
+ },
+ "Famous Bowl  Super Platter": {
+  "image": "FBPLTNEW.jpg",
+  "price": 295.0,
+  "cat": "SNACKS",
+  "desc": "A group-size serving of our KFC Famous Bowl - perfect for sharing!"
+ },
+ "Shots Combo": {
+  "image": "ASHOTSCBO.jpg",
+  "price": 165.0,
+  "cat": "SNACKS",
+  "desc": "Bite-sized pieces of spicy boneless chicken thats crispy on the outside, tender on the inside, with your choice of fixins and drink."
+ },
+ "Large Shots Combo": {
+  "image": "SHOTS-LCBO.jpg",
+  "price": 210.0,
+  "cat": "SNACKS",
+  "desc": "Our crunchy Shots -- Fun Shots or Hot Shots-- matched with our well loved crispy fries or your choice of fixin and a drink."
+ },
+ "Famous Bowl": {
+  "image": "FAMBOWL.jpg",
+  "price": 85.0,
+  "cat": "SNACKS",
+  "desc": "KFC snack favorite, Famous bowl, filled with all your KFC favorites"
+ },
+ "Famous Bowl Meal": {
+  "image": "FAMBOWLCBO.jpg",
+  "price": 115.0,
+  "cat": "SNACKS",
+  "desc": "Famous bowl with drink"
+ },
+ "Mini Brownie": {
+  "image": "BRWNY-M.jpg",
+  "price": 45.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Small but mighty, KFC's Mini Brownie packs all the rich, fudgy chocolate goodness you crave in one perfectly sized bite. Add it to your order today."
+ },
+ "Brownie Box": {
+  "image": "6PCBRWNEBOX.jpg",
+  "price": 210.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Brownie Box is a treat for any chocolate lover. Rich, fudgy brownies baked to perfection - the ultimate sweet ending to any KFC meal."
+ },
+ "Coke Float": {
+  "image": "COKEFLOAT.jpg",
+  "price": 85.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Coke Float brings together the classic fizzy taste of ice-cold Coca-Cola and creamy soft-serve ice cream. Refreshing, fun, and the perfect drink to wash d"
+ },
+ "Coke Zero Float": {
+  "image": "COKEZEROFLOAT.jpg",
+  "price": 85.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Coke Zero Float gives you the bold, refreshing taste of Coke Zero with creamy soft-serve on top. All the float fun with zero sugar."
+ },
+ "Royal Float": {
+  "image": "ROYALFLOAT.jpg",
+  "price": 85.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Royal Float pairs the sweet, tropical taste of Royal with a scoop of velvety soft-serve ice cream. A uniquely refreshing drink that's hard to resist."
+ },
+ "Sprite Float": {
+  "image": "SPRITEFLOAT.jpg",
+  "price": 85.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Sprite Float combines the crisp, lemon-lime fizz of Sprite with a generous scoop of creamy soft-serve. Cool, refreshing, and the perfect accompaniment to "
+ },
+ "Caramel Sundae": {
+  "image": "SUNDAECARML.jpg",
+  "price": 55.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Caramel Sundae pairs creamy soft-serve ice cream with a warm, buttery caramel drizzle. A sweet, satisfying finish to any KFC meal."
+ },
+ "Chocolate Sundae": {
+  "image": "SUNDAECHOC.jpg",
+  "price": 55.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Chocolate Sundae features smooth, creamy soft-serve ice cream drizzled with rich chocolate sauce. A classic, irresistible treat for any chocolate lover."
+ },
+ "Strawberry Sundae": {
+  "image": "SUNDAESTRWBERRY.jpg",
+  "price": 55.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Strawberry Sundae combines smooth, creamy soft-serve ice cream with a vibrant, fruity strawberry topping. Light, refreshing, and the perfect sweet treat."
+ },
+ "Unsweetened Iced Tea Regular": {
+  "image": "ICEDTEAUNSWT-R.jpg",
+  "price": 85.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Our House Blend Iced Tea is UNSWEETENED. Kindly add syrup at your desired sweetness level."
+ },
+ "Unsweetened Iced Tea Medium": {
+  "image": "ICEDTEAUNSWT-M.jpg",
+  "price": 95.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Our House Blend Iced Tea is UNSWEETENED. Kindly add syrup at your desired sweetness level."
+ },
+ "Unsweetened Iced Tea Large": {
+  "image": "ICEDTEAUNSWT-L.jpg",
+  "price": 100.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Our House Blend Iced Tea is UNSWEETENED. Kindly add syrup at your desired sweetness level."
+ },
+ "Regular Coke": {
+  "image": "COKE-R.jpg",
+  "price": 80.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Coke Regular"
+ },
+ "Medium Coke": {
+  "image": "COKE-M.jpg",
+  "price": 90.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Medium Coke is the classic, ice-cold Coca-Cola experience in a just-right serving size. Always refreshing alongside your favorite KFC chicken."
+ },
+ "Large Coke": {
+  "image": "COKE-L.jpg",
+  "price": 100.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Large Coke is an extra-refreshing, ice-cold serving of classic Coca-Cola. Ideal for bigger meals, long hangouts, or whenever you need a seriously satisfyi"
+ },
+ "Regular Cokezero": {
+  "image": "COKEZERO-R.jpg",
+  "price": 80.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Coke Zero Regular"
+ },
+ "Medium Cokezero": {
+  "image": "COKEZERO-M.jpg",
+  "price": 90.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Coke Zero Medium"
+ },
+ "Large Cokezero": {
+  "image": "COKEZERO-L.jpg",
+  "price": 100.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Coke Zero Large"
+ },
+ "Regular Royal": {
+  "image": "ROYAL-R.jpg",
+  "price": 80.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Royal Regular"
+ },
+ "Medium Royal": {
+  "image": "ROYAL-M.jpg",
+  "price": 90.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Medium Royal brings a sweet, tropical fruit flavor in a refreshing, ice-cold serving. Pair it with any KFC meal for a fun, fruity experience."
+ },
+ "Large Royal": {
+  "image": "ROYAL-L.jpg",
+  "price": 100.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Royal Large"
+ },
+ "Regular Sprite": {
+  "image": "SPRITE-R.jpg",
+  "price": 80.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Sprite Regular"
+ },
+ "Medium Sprite": {
+  "image": "SPRITE-M.jpg",
+  "price": 90.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Medium Sprite offers a crisp, lemon-lime fizz that cuts through the richness of your favorite fried chicken. Light, refreshing, and always a great pairing"
+ },
+ "Large Sprite": {
+  "image": "SPRITE-L.jpg",
+  "price": 100.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Large Sprite delivers more of that light, crisp, lemon-lime refreshment you love. Perfect for beating the heat or just enjoying alongside your favorite KF"
+ },
+ "Iced Black Coffee": {
+  "image": "ICEDBLACKCOFFEE.jpg",
+  "price": 70.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Iced Black Coffee delivers a smooth, bold coffee flavor over ice. A simple, refreshing pick-me-up that pairs perfectly with any KFC meal."
+ },
+ "Creamy Iced Coffee": {
+  "image": "CREAMICEDCOFFEE.jpg",
+  "price": 75.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Creamy Iced Coffee blends rich espresso with smooth, velvety cream and ice for a refreshing, indulgent coffee drink you'll want every day."
+ },
+ "Brewed Coffee": {
+  "image": "BRWDCOF.jpg",
+  "price": 65.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "KFC's Brewed Coffee is freshly brewed and full of rich, smooth flavor. Whether you're starting your morning or taking a midday break, it's the perfect warm comp"
+ },
+ "Bottled Water": {
+  "image": "BTLWATER.jpg",
+  "price": 40.0,
+  "cat": "DRINKS & DESSERTS",
+  "desc": "Bottled Water"
+ },
+ "Large Gravy": {
+  "image": "GRVY-L.jpg",
+  "price": 55.0,
+  "cat": "SIDES",
+  "desc": "A heftier serving of our famous gravy."
+ },
+ "Regular Gravy": {
+  "image": "GRVY-R.jpg",
+  "price": 35.0,
+  "cat": "SIDES",
+  "desc": "An extra serving of our famous gravy."
+ },
+ "Extra Chicken Butter Rice": {
+  "image": "EXCBRICE.jpg",
+  "price": 55.0,
+  "cat": "SIDES",
+  "desc": "Chicken Butter Rice"
+ },
+ "Rice": {
+  "image": "RICE.jpg",
+  "price": 50.0,
+  "cat": "SIDES",
+  "desc": "Our steamed rice is the perfect add-on to any KFC meal. Light, fluffy, and always satisfying - order extra rice to complete your feast."
+ },
+ "Crispy Fries": {
+  "image": "CF-R.jpg",
+  "price": 80.0,
+  "cat": "SIDES",
+  "desc": "Crispy French fries (ÃƒÂ  la carte) that are golden, salty, and addictively crunchy, all at a price that won't hurt your wallet. Perfect for snacking or pairing"
+ },
+ "Large Crispy Fries": {
+  "image": "CF-L.jpg",
+  "price": 100.0,
+  "cat": "SIDES",
+  "desc": "Our large fries are bold in crunch, full of flavor, and plenty to enjoy on their own or to share. Make every bite count and satisfy your cravings today!"
+ },
+ "Junior Bucket of Fries": {
+  "image": "CF-BUCKET.jpg",
+  "price": 150.0,
+  "cat": "SIDES",
+  "desc": "Our signature thick cut flavored fries in a junior bucket."
+ },
+ "Mashed Potato Regular": {
+  "image": "MPOT-R.jpg",
+  "price": 65.0,
+  "cat": "SIDES",
+  "desc": "KFC's mashed potato is made with smooth, creamy mashed potato topped with our signature gravy. it's the ultimate comfort side dish to pair with your fried chick"
+ },
+ "Large Mashed Potato": {
+  "image": "MPOT-L.jpg",
+  "price": 85.0,
+  "cat": "SIDES",
+  "desc": "Our large mashed potato topped with our signature gravy is rich, smooth, and melts in your mouth. Perfect for big cravings or sharing."
+ },
+ "Buttered Corn Regular": {
+  "image": "BCORN-R.jpg",
+  "price": 65.0,
+  "cat": "SIDES",
+  "desc": "Buttered Corn"
+ },
+ "Large Buttered Corn": {
+  "image": "BCORN-L.jpg",
+  "price": 85.0,
+  "cat": "SIDES",
+  "desc": "Large Buttered Corn"
+ },
+ "Coleslaw Regular": {
+  "image": "CLSLW-R.jpg",
+  "price": 80.0,
+  "cat": "SIDES",
+  "desc": "A mix of crisp cabbage and carrots tossed in a tangy, creamy dressing. Light, flavorful, and perfect with any meal. Check out the coleslaw salad price below and"
+ },
+ "Large Coleslaw": {
+  "image": "CLSLW-L.jpg",
+  "price": 115.0,
+  "cat": "SIDES",
+  "desc": "Can't get enough of our coleslaw? Order a bigger portion of our tasty and crunchy salad with a creamy, tangy kick. The large coleslaw salad is perfect for shari"
+ },
+ "Macaroni Salad Regular": {
+  "image": "MAC-R.jpg",
+  "price": 80.0,
+  "cat": "SIDES",
+  "desc": "Our creamy chicken macaroni salad brings cool, refreshing flavor in every bite. Smooth, savory, and perfectly balanced to complete your KFC meal."
+ },
+ "Large Macaroni": {
+  "image": "MAC-L.jpg",
+  "price": 115.0,
+  "cat": "SIDES",
+  "desc": "The large chicken macaroni salad is a bigger serving of goodness. Hearty, smooth, and satisfying for those who want to balance their meal."
+ },
+ "Mushroom Soup": {
+  "image": "MSHRMSPNEW.jpg",
+  "price": 70.0,
+  "cat": "SIDES",
+  "desc": "Creamy soup with real mushroom pieces."
+ },
+ "Coleslaw Salad  Super Platter": {
+  "image": "CSLAWPLT.jpg",
+  "price": 310.0,
+  "cat": "SIDES",
+  "desc": "A group-size serving of our KFC Coleslaw Salad - perfect for sharing!"
+ },
+ "Macaroni Salad  Super Platter": {
+  "image": "MACAPLT.jpg",
+  "price": 310.0,
+  "cat": "SIDES",
+  "desc": "A group-size serving of our KFC Macaroni Salad - perfect for sharing!"
+ },
+ "Mashed Potato Super Platter": {
+  "image": "MPOTPLT.jpg",
+  "price": 255.0,
+  "cat": "SIDES",
+  "desc": "A group-size serving of our KFC Mashed Potato - perfect for sharing!"
+ },
+ "Buttered Corn  Super Platter": {
+  "image": "BCORNPLT.jpg",
+  "price": 255.0,
+  "cat": "SIDES",
+  "desc": "A group-size serving of our KFC Buttered Corn - perfect for sharing!"
+ }
+}

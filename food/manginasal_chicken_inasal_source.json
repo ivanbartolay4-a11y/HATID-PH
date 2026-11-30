@@ -1,0 +1,35 @@
+{
+  "chain": "Mang Inasal",
+  "category": "Chicken Inasal",
+  "source_kind": "Official Mang Inasal product photography (order.manginasal.ph catalogue, /jedi/mi/prod/)",
+  "items": [
+    {
+      "row": "PM1 Chicken Inasal w/ Rice",
+      "official_card": "Paa Large – PM1",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PM1Solo_20250508160357.jpg?s=700",
+      "price_php": 145
+    },
+    {
+      "row": "Pa-a Large Inasal",
+      "official_card": "Paa Large – PM1",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PM1Solo_20250508160357.jpg?s=700",
+      "price_php": 189
+    },
+    {
+      "row": "Pecho Inasal",
+      "official_card": "Pecho Large – PM2",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PechoSolo_20250306232419.jpg?s=700",
+      "price_php": 199
+    },
+    {
+      "row": "PM2 Chicken Inasal",
+      "official_card": "Pecho Large – PM2 (with drink)",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PM2withDrinks_20250425152630.jpg?s=700",
+      "price_php": 175
+    }
+  ],
+  "processing": "White-canvas bbox crop, centred on 4:3 white canvas 1000x750, downscaled. No retouching of food, no text/badges.",
+  "note": "Mang Inasal's live nomenclature is PM1 (Paa Large) and PM2 (Pecho Large); the MoveIt row names were kept, the photos follow the official cards.",
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

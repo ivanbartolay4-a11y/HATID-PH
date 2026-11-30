@@ -1,0 +1,14 @@
+{
+  "item": "Chowking — Lomi (kept as requested)",
+  "source_kind": "AI-assisted recreation in official Chowking product-photo style (no Lomi SKU exists in the current Chowking PH catalogue — 0 of 276 SKU, 0 on chowking.ph)",
+  "reference_images": [
+    "https://asset.jfcapps.com/jedi/ck/prod/BeefMamiLarge_20260621231231.jpg?s=700 (white bowl, angle, broccoli-free plating, broth look)",
+    "https://asset.jfcapps.com/jedi/ck/prod/BeefWontonMamiLarge_20260621231451.jpg?s=700 (topping arrangement, lighting)"
+  ],
+  "composition": "Filipino pork lomi — thick yellow miki noodles in thick glossy brown sauce-broth, sliced pork, chicharon, halved quail eggs, pechay, spring onion; white ceramic noodle bowl",
+  "processing": "White-canvas bbox crop, centred on 4:3 white canvas 1000x750, downscaled. No text/badges/logos.",
+  "menu_price_php": 145,
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336",
+  "note": "User explicitly rejected replacing Lomi with Pancit Canton; the Lomi row stays."
+}

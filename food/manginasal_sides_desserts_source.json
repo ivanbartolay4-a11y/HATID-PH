@@ -1,0 +1,41 @@
+{
+  "chain": "Mang Inasal",
+  "category": "Sides & Desserts",
+  "source_kind": "Official Mang Inasal product photography (order.manginasal.ph catalogue, /jedi/mi/prod/)",
+  "changes": "Demo rows that do not exist in the live catalogue were replaced by real SKUs: 'Unli Rice' has no SKU (0 hits) -> Plain Rice ₱29; 'Atsara' has no SKU (0 hits) -> Sabaw ₱12; 'Halo-Halo (Large)' is not a Mang Inasal size -> Halo-Halo Regular ₱109.",
+  "items": [
+    {
+      "row": "Plain Rice",
+      "official_card": "Plain Rice",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PlainRice_20250430154840.jpg?s=700",
+      "price_php": 29
+    },
+    {
+      "row": "Sabaw",
+      "official_card": "Soup",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/Soup_20250430155338.jpg?s=700",
+      "price_php": 12
+    },
+    {
+      "row": "Chicken Oil",
+      "official_card": "Chicken Oil (sachet)",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/ChickenOil_20250508161504.jpg?s=700",
+      "price_php": 7
+    },
+    {
+      "row": "Halo-Halo (Small)",
+      "official_card": "Extra Creamy Halo-Halo Small",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/CREAMY_HALOHALO_20250816140144.jpg?s=700",
+      "price_php": 86
+    },
+    {
+      "row": "Halo-Halo (Regular)",
+      "official_card": "Crema de Leche Halo-Halo Regular",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/CremadeLecheHaloHaloRegular_20250429164309.jpg?s=700",
+      "price_php": 109,
+      "note": "The catalogue serves one identical JPEG for both Extra Creamy sizes, so the Regular (larger) row uses the distinct Crema de Leche Regular card instead of duplicating the same photo."
+    }
+  ],
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

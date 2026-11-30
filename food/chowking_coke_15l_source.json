@@ -1,0 +1,10 @@
+{
+  "item": "Chowking — Coke 1.5L (bottle)",
+  "source_kind": "Official Chowking product photography (Coke bottle SKU, order.chowking.ph delivery catalogue — only bottled-Coke card; real Coca-Cola packaging kept)",
+  "source_image": "https://asset.jfcapps.com/jedi/ck/prod/1LCOKE_20260220143438.jpg?s=700",
+  "official_name": "Coke 1L (bottled Coke card) — Coca-Cola PET bottle, red label",
+  "processing": "White-canvas bbox crop, centred on 4:3 white canvas 1000x750, downscaled. No retouching; brand label is real product packaging.",
+  "menu_price_php": 89,
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

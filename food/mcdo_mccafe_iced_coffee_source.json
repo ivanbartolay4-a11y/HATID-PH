@@ -1,0 +1,13 @@
+{
+  "item": "McDonald's — McCafe Iced Coffee",
+  "source_kind": "Official McDonald's McCafe Iced Coffee product photography, not AI-generated",
+  "source_page": "https://www.mcdonalds.com/us/en-us/product/iced-coffee-small.html",
+  "source_image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1212_MediumIcedCoffee_1564x1564-1?wid=2000&fmt=png-alpha&resmode=sharp2",
+  "ph_photo_note": "mcdonalds.com.ph Drinks & Desserts lists only McCafe Premium Roast Coffee (hot); no iced coffee on the PH menu. This is the official McDonald's McCafe Iced Coffee asset (clear McCafe glass, iced coffee with cream, coffee beans).",
+  "source_png_sha256": "0e712651ba1aa953ec73fc862ffeb0091395af6fe17c08daad53d39df177d292",
+  "processing": "White alpha composite, white-canvas crop, center on 4:3, resize; no food/logo retouching.",
+  "menu_price_php": 89,
+  "price_note": "Existing MoveIt demo price preserved; not asserted as a current McDelivery PH price.",
+  "thumbnail_px": 256,
+  "zoom_px": 448
+}

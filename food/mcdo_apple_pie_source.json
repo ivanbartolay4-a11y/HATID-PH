@@ -1,0 +1,13 @@
+{
+  "item": "McDonald's — Apple Pie",
+  "source_kind": "Official McDonald's Baked Apple Pie product photography, not AI-generated",
+  "source_page": "https://corporate.mcdonalds.com/corpmcd/our-stories/media-assets-library/media-article/baked_apple_pie.html",
+  "source_image": "https://s7d1.scene7.com/is/image/mcdonalds/NR_202004_0706_BakedApplePie_Broken_2000x2000?wid=2000&fmt=png-alpha&resmode=sharp2",
+  "ph_photo_note": "mcdonalds.com.ph returns HTTP 403 to this sandbox; no PH-specific Apple Pie card could be downloaded. This is the official global McDonald's Baked Apple Pie asset (whole pie + broken half showing the cinnamon apple filling).",
+  "source_png_sha256": "28f4f280fcfd75a5979ab8a4c969902972bb8be9ce0fa5870f89f2af39ff4446",
+  "processing": "White alpha composite, white-canvas crop, center in square, resize; no food/logo retouching.",
+  "menu_price_php": 45,
+  "price_note": "Existing MoveIt demo price preserved; not asserted as a current McDelivery PH price.",
+  "thumbnail_px": 256,
+  "zoom_px": 448
+}

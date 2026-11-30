@@ -1,0 +1,13 @@
+{
+  "item": "Chowking — Beef Chao Fan w/ Coke",
+  "source_kind": "Official Chowking Delivery (order.chowking.ph) product photography, not AI-generated",
+  "source_page": "https://order.chowking.ph/menu  (section: Chao Fan)",
+  "source_image": "https://asset.jfcapps.com/jedi/ck/prod/BEEF-CHAO-FAN-WITH-DRINK_20260129222156.jpg?s=300",
+  "official_description": "Beef Chao Fan - mas beefy, mas pinasarap, kakaibang beefy wok-sarap!",
+  "source_sha256": "9c98c3d7e6a00a21e1d88da01fb05044a31ec0888ea46219d6bea6cb22ea22a5",
+  "processing": "Crop white canvas, center on 4:3 white canvas, resize. Badge and drink kept as Chowking publishes them; no food/logo retouching.",
+  "menu_price_php": 159,
+  "price_note": "Existing MoveIt demo price preserved; not asserted as a current Chowking delivery price.",
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

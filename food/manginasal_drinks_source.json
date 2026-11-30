@@ -1,0 +1,22 @@
+{
+  "chain": "Mang Inasal",
+  "category": "Drinks",
+  "source_kind": "Official Mang Inasal product photography (order.manginasal.ph catalogue, /jedi/mi/prod/)",
+  "changes": "'Calamansi Juice' has no SKU in the live catalogue (0 hits for 'calamansi') -> replaced by the real Coke Medium ₱56. Iced Tea now uses the official Lipton Iced Tea card at the official ₱45 Small price.",
+  "items": [
+    {
+      "row": "Coke Medium",
+      "official_card": "Coke Medium",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/Coke_20250430153303.jpg?s=700",
+      "price_php": 56
+    },
+    {
+      "row": "Iced Tea",
+      "official_card": "Iced Tea Small",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/IcedTea_20250430152839.jpg?s=700",
+      "price_php": 45
+    }
+  ],
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

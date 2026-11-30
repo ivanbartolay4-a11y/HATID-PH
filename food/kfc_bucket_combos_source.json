@@ -1,0 +1,47 @@
+{
+  "chain": "KFC",
+  "category": "Bucket Combos",
+  "source_kind": "Official KFC Philippines menu data + product photography (www.kfc.com.ph/menu, tictuk CDN)",
+  "changes": "The 4 demo rows (8-pc Bucket w/ Coke ₱729, Zinger w/ Fries & Coke ₱219, 1-pc Chicken w/ Fries & Coke ₱189, Hotshots w/ Fries & Coke ₱175) were not KFC PH SKUs at those prices. Category rebuilt with the 6 real BUCKET COMBOS items; the bucket photos ship with a beige studio backdrop, so the background was removed with rembg (u2net/isnet) and re-composited on pure white: no food, packaging or logo was retouched.",
+  "items": [
+    {
+      "row": "4-Pc Bucket Combo",
+      "price_php": 510,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/BMEAL4.jpg",
+      "official_card": "4-Pc Bucket Combo",
+      "note": "official desc: 4 pcs chicken, gravy, 2 sides, 2 drinks, 2 rice"
+    },
+    {
+      "row": "6-Pc Bucket Combo",
+      "price_php": 780,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/SWBMEAL.jpg",
+      "official_card": "6-PC Bucket Combo"
+    },
+    {
+      "row": "8-Pc Bucket Combo",
+      "price_php": 1010,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/BMEAL2.jpg",
+      "official_card": "8-PC Bucket Combo"
+    },
+    {
+      "row": "Bucket of 6 with Spaghetti Platter",
+      "price_php": 800,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/BUCK6SPAG.jpg",
+      "official_card": "Bucket of 6 with Spaghetti Platter"
+    },
+    {
+      "row": "Bucket of 8 with Fixin Super Platter",
+      "price_php": 970,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/BUCK8PLATTER.jpg",
+      "official_card": "Bucket of 8 with Fixin Super Platter"
+    },
+    {
+      "row": "Bucket of 10 with Super Platter",
+      "price_php": 1250,
+      "source_image": "https://cdn.tictuk.com/04d917c0-7bcd-6ced-acad-3e4db2bcbfd5/menus/BUCK10PLATTER.jpg",
+      "official_card": "Bucket of 10 with Super Platter"
+    }
+  ],
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

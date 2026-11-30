@@ -1,0 +1,13 @@
+{
+  "item": "Chowking — Yang Chow Fried Rice",
+  "source_kind": "AI-assisted recreation in official Chowking product-photo style (no official Yang Chow fried-rice card exists in the current Chowking PH catalogue)",
+  "reference_images": [
+    "https://asset.jfcapps.com/jedi/ck/prod/EXTRA-EGG-FRIED-RICE_20260130002843.jpg?s=700 (plate + domed mound styling)",
+    "https://asset.jfcapps.com/jedi/ck/prod/EGG-FRIED-RICE-GROUP-PLATTER_20260129162532.jpg?s=700 (rice texture / mix-in look)"
+  ],
+  "official_composition": "Stir-fried rice with chorizo, ham, shrimp, egg and vegetables (Chowking Yang Chow description); served good for two on a white round plate",
+  "processing": "White-canvas bbox crop, centred on 4:3 white canvas (1000x750), downscaled. No text/badges/logos.",
+  "menu_price_php": 145,
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

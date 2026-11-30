@@ -1,0 +1,11 @@
+{
+  "item": "Chowking — Lumpiang Shanghai (4pc)",
+  "renamed_from": "Lumpiang Shanghai (6pc) — Chowking sells 4pc and 12pc only, so the row now follows the live menu count",
+  "source_kind": "Official Chowking product photography (4pc Lumpiang Shanghai, order.chowking.ph catalogue)",
+  "source_image": "https://asset.jfcapps.com/jedi/ck/prod/4PCLUMPIA_20260220152713.jpg?s=700",
+  "official_name": "4pc Lumpiang Shanghai — crispy golden pork spring rolls on a white boat plate",
+  "processing": "White-canvas bbox crop, centred on 4:3 white canvas 1000x750, downscaled. No retouching of food, no text/badges.",
+  "menu_price_php": 75,
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

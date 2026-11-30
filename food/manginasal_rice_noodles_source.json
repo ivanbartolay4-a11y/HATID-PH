@@ -1,0 +1,23 @@
+{
+  "chain": "Mang Inasal",
+  "category": "Rice & Noodles",
+  "source_kind": "Official Mang Inasal product photography (order.manginasal.ph catalogue, /jedi/mi/prod/)",
+  "items": [
+    {
+      "row": "Palabok",
+      "official_card": "Palabok Regular Size",
+      "official_description": "Noodles in thick rich sauce seasoned with chopped spring onions, hard-boiled egg slices, shrimp, chicharon bits, meaty pork, and tinapa.",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PalabokSolo_20250818143240.jpg?s=700",
+      "price_php": 99
+    },
+    {
+      "row": "Java Rice (replaced the non-existent 'Pancit Bihon' row)",
+      "official_card": "Java Rice",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/JavaRice_20250430155118.jpg?s=700",
+      "price_php": 40
+    }
+  ],
+  "note": "Mang Inasal's live catalogue (126 SKUs) has NO pancit/bihon/canton/mami/lomi item — 0 hits for each keyword. The MoveIt 'Pancit Bihon' row was demo data, so it was replaced by the real Rice & Noodles item Java Rice. Chain category count unchanged.",
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

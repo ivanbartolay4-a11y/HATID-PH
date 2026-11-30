@@ -1,0 +1,30 @@
+{
+  "chain": "Mang Inasal",
+  "category": "Inasal Combos",
+  "note": "Promo ribbons ('PAA' / 'PECHO' / 'Good for 4-6') were excluded by cropping below the ribbon line — no inpainting, food untouched.",
+  "items": [
+    {
+      "row": "Pa-a Large Inasal w/ Coke",
+      "official_card": "SOLO FIESTA: Chicken Inasal Paa (with drink)",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/ChickInasalPaaSoloFiestawDrink_20250818164332.jpg?s=700",
+      "price_php": 219
+    },
+    {
+      "row": "Pecho Inasal w/ Coke",
+      "official_card": "SOLO FIESTA: Chicken Inasal Pecho (with drink)",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/FiestaSoloPecho_20250508145909.jpg?s=700",
+      "price_php": 229
+    },
+    {
+      "row": "Inasal Family Pack w/ Coke",
+      "official_card": "FAMILY FIESTA: All Chicken Inasal Paa",
+      "source_image": "https://asset.jfcapps.com/jedi/mi/prod/PaaFiesta_20250306231330.jpg?s=700",
+      "price_php": 749,
+      "composition": "Official Mang Inasal FAMILY FIESTA: All Chicken Inasal Paa bilao (6pc paa on java rice, green bilao) + the official Mang Inasal 1.5L Coca-Cola bottle photo, placed together on one seamless white canvas",
+      "coke_source": "https://asset.jfcapps.com/jedi/mi/prod/Coke1p5L_20250430162527.jpg?s=700",
+      "note": "Mang Inasal has no single official card showing the bilao together with the 1.5L Coke, so the two official photos were composed side by side (no retouching of either product)."
+    }
+  ],
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}

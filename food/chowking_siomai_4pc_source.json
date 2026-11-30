@@ -1,0 +1,11 @@
+{
+  "item": "Chowking — Siomai (4pc)",
+  "source_kind": "Official Chowking product photography (4pc Fried Pork Siomai, order.chowking.ph catalogue)",
+  "source_image": "https://asset.jfcapps.com/jedi/ck/prod/4PC-FRIED-SIOMAI-SMALL-BOAT_20260127172053.jpg?s=700",
+  "official_name": "4pc Fried Pork Siomai — golden fried siomai on a white boat plate",
+  "processing": "White-canvas bbox crop, centred on 4:3 white canvas 1000x750, downscaled. No retouching of food, no text/badges.",
+  "menu_price_php": 65,
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336",
+  "note": "Fried (not steamed) siomai, as sold on the live Chowking menu."
+}

@@ -1,0 +1,13 @@
+{
+  "item": "Chowking — Beef Lauriat",
+  "source_kind": "Recreated lauriat plating (not an official Chowking beef-lauriat card)",
+  "why": "Official Chowking menu (chowking.ph/menu, Lauriat; order.chowking.ph Chao Fan/Lauriat) lists NO beef lauriat. Lau# variants are: Chinese-Style Fried Chicken, Chix & Sauce, Sweet 'n' Sour Chicken/Pork/Fish, Pancit Canton.",
+  "reference_images": [
+    "official Chowking 'Fried Chicken NEW Lauriat' product photo (order.chowking.ph)",
+    "official Chowking 'Braised Beef with Rice' product photo (order.chowking.ph)"
+  ],
+  "processing": "AI-assisted re-composition matching the official Chicken Lauriat plating with braised beef as main; white bg, 4:3 canvas, no badge/text/logos, no retouching of the reference shots.",
+  "menu_price_php": 215,
+  "thumbnail_px": "256x192",
+  "zoom_px": "448x336"
+}
